@@ -1,0 +1,7 @@
+{
+  "name": "amparo-frontend-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
